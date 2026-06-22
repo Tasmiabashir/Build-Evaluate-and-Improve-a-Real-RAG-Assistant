@@ -1,0 +1,13 @@
+# Virtual environments
+assignment_env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+*.key
+
+# OS
+.DS_Store
